@@ -52,10 +52,3 @@ imagenes/
 sonidos/
 requirements.txt
 README.md
-```
-
-## Creditos
-
-- **Codigo:** desarrollado con apoyo de Claude (IA de Anthropic).
-- **Imagenes:** (escribe aqui de donde salieron)
-- **Musica y sonidos:** (escribe aqui de donde salieron)
